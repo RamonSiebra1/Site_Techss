@@ -48,7 +48,7 @@ h3{font-size:1.15rem;letter-spacing:-.01em;line-height:1.25}
 .site-header{position:fixed;inset:0 0 auto;height:var(--header);z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
 .site-header.is-scrolled{background:rgba(5,9,15,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand img{height:44px;width:auto}
+.brand img{height:50px;width:auto}
 .nav{display:flex;gap:34px}
 .nav a{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--silver);position:relative;padding:6px 0}
 .nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--blue);transition:width .3s}
@@ -141,9 +141,9 @@ h3{font-size:1.15rem;letter-spacing:-.01em;line-height:1.25}
 .tunnel-art{color:var(--blue);border:1px solid var(--line);background:
   linear-gradient(rgba(47,123,255,.05),rgba(47,123,255,0)),var(--bg-2);padding:20px}
 .tunnel-art{position:relative;overflow:hidden}
-.tunnel-photo{display:none;width:100%;aspect-ratio:600/340;object-fit:cover}
+.tunnel-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;pointer-events:none}
 .tunnel-art.has-photo{padding:0}
-.tunnel-art.has-photo .tunnel-photo{display:block}
+.tunnel-art.has-photo .tunnel-photo{position:static;display:block;height:auto;aspect-ratio:600/340;opacity:1;pointer-events:auto}
 .tunnel-art.has-photo svg{display:none}
 .tunnel-art.has-photo::after{content:"";position:absolute;inset:0;border:1px solid var(--line-2);pointer-events:none}
 .tunnel-art .draw{stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.4s ease}
@@ -188,7 +188,7 @@ h3{font-size:1.15rem;letter-spacing:-.01em;line-height:1.25}
 /* ---------- footer ---------- */
 .site-footer{border-top:1px solid var(--line);padding:40px 0}
 .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;color:var(--silver)}
-.footer-inner img{height:36px;width:auto}
+.footer-inner img{height:40px;width:auto}
 
 /* ---------- reveal ---------- */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
@@ -218,7 +218,7 @@ h3{font-size:1.15rem;letter-spacing:-.01em;line-height:1.25}
   .menu-open .site-header{background:rgba(5,9,15,.97)}
   .menu-toggle{display:block}
   .header-actions .btn-sm{display:none}
-  .brand img{height:36px}
+  .brand img{height:40px}
   .about-grid,.tunnel-grid,.contact-grid{grid-template-columns:1fr;gap:44px}
   .tunnel-art{order:2}
   .section{padding:96px 0}

@@ -54,6 +54,18 @@
     });
   });
 
+  /* logo: volta suave ao topo (o cabeçalho é fixo, então a âncora sozinha não rola) */
+  var brand = document.querySelector(".brand");
+  if (brand && brand.getAttribute("href").charAt(0) === "#") {
+    brand.addEventListener("click", function (e) {
+      e.preventDefault();
+      document.body.classList.remove("menu-open");
+      toggle.setAttribute("aria-expanded", "false");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      if (history.replaceState) history.replaceState(null, "", location.pathname + location.search);
+    });
+  }
+
   /* seção atual no menu */
   var links = {};
   document.querySelectorAll(".nav a").forEach(function (a) {
@@ -189,7 +201,8 @@
   if (photo) {
     var ok = function () { art.classList.add("has-photo"); };
     var fail = function () { photo.remove(); };
-    if (photo.complete) { photo.naturalWidth ? ok() : fail(); }
+    /* a foto carrega sob demanda (loading="lazy"): só vira visível quando termina de baixar */
+    if (photo.complete && photo.naturalWidth) ok();
     else { photo.addEventListener("load", ok); photo.addEventListener("error", fail); }
     var setAlt = function () {
       var en = window.TECHSS_LANG && window.TECHSS_LANG() === "en";

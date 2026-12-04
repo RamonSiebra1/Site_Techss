@@ -22,11 +22,11 @@
 .theme-light .nav a:hover,.theme-light .nav a.is-current{color:var(--text)}
 .theme-light .lang button.is-active{color:var(--text)}
 .theme-light .menu-toggle span{background:var(--text)}
-.theme-light .brand img{height:46px}
+.theme-light .brand img{height:50px}
 @media (max-width:900px){
   .theme-light .nav{background:rgba(244,246,249,.98)}
   .theme-light.menu-open .site-header,.theme-light .menu-open .site-header{background:rgba(244,246,249,.98)}
-  .theme-light .brand img{height:38px}
+  .theme-light .brand img{height:40px}
 }
 
 /* hero: papel de blueprint claro */
@@ -64,7 +64,6 @@
 .theme-light .site-footer{background:#071833;border-color:#071833;color:#c9d3e2}
 .theme-light .footer-inner{color:#c9d3e2}
 .theme-light .footer-inner .muted{color:#8a99b0}
-.theme-light .footer-inner img{content:url("../img/techss-logo-dark.png")}
 
 /* página de vídeos */
 .theme-light .page-head{background:radial-gradient(ellipse at 80% 0%,rgba(26,95,214,.10),transparent 55%),#eef2f8}
