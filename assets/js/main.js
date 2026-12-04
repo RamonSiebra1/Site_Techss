@@ -21,7 +21,8 @@
       var k = n.getAttribute("data-i18n");
       n.textContent = l === "en" && I18N.en[k] ? I18N.en[k] : n.dataset.pt;
     });
-    document.title = l === "en" ? I18N.en._title : ptTitle;
+    var tKey = document.body.getAttribute("data-page") === "videos" ? "_title_videos" : "_title";
+    document.title = l === "en" ? I18N.en[tKey] : ptTitle;
     document.querySelectorAll(".lang button").forEach(function (b) {
       b.classList.toggle("is-active", b.dataset.lang === l);
       b.setAttribute("aria-pressed", b.dataset.lang === l);
@@ -55,7 +56,10 @@
 
   /* seção atual no menu */
   var links = {};
-  document.querySelectorAll(".nav a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
+  document.querySelectorAll(".nav a").forEach(function (a) {
+    var h = a.getAttribute("href");
+    if (h.charAt(0) === "#") links[h.slice(1)] = a;
+  });
   if ("IntersectionObserver" in window) {
     var secObs = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
@@ -68,18 +72,40 @@
     Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) secObs.observe(s); });
   }
 
-  /* ---------- vídeo do hero ---------- */
+  /* ---------- vídeo do hero ----------
+     Só carrega em telas grandes, sem economia de dados e sem conexão lenta.
+     No celular nenhum byte do vídeo é baixado: fica a animação em código. */
   var hero = document.querySelector(".hero");
   var video = document.getElementById("heroVideo");
   if (video) {
-    var showVideo = function () { hero.classList.add("has-video"); window.dispatchEvent(new Event("techss:video")); };
-    if (video.readyState >= 3) showVideo();
-    video.addEventListener("canplay", showVideo, { once: true });
-    var sources = video.querySelectorAll("source");
-    var failed = 0;
-    sources.forEach(function (s) {
-      s.addEventListener("error", function () { failed++; if (failed === sources.length) video.remove(); });
-    });
+    var conn = navigator.connection || {};
+    var slow = conn.saveData || /(^|-)2g$/.test(conn.effectiveType || "");
+    var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var big = window.matchMedia("(min-width: 900px)").matches;
+    if (big && !slow && !reduceMotion) {
+      [["webm", "video/webm"], ["mp4", "video/mp4"]].forEach(function (s) {
+        var src = video.getAttribute("data-" + s[0]);
+        if (!src) return;
+        var el = document.createElement("source");
+        el.src = src; el.type = s[1];
+        video.appendChild(el);
+      });
+      var showVideo = function () {
+        hero.classList.add("has-video");
+        window.dispatchEvent(new Event("techss:video"));
+        var p = video.play(); if (p && p.catch) p.catch(function () {});
+      };
+      video.addEventListener("canplay", showVideo, { once: true });
+      var srcs = video.querySelectorAll("source"), failed = 0;
+      srcs.forEach(function (s) {
+        s.addEventListener("error", function () { failed++; if (failed === srcs.length) video.remove(); });
+      });
+      video.muted = true;
+      video.preload = "auto";
+      video.load();
+    } else {
+      video.remove();
+    }
   }
 
   /* ---------- abas de ensaio ---------- */
@@ -124,7 +150,7 @@
     status.textContent = t(key) || I18N.pt[key];
     status.className = "form-status " + (cls || "");
   }
-  form.addEventListener("submit", function (e) {
+  if (form) form.addEventListener("submit", function (e) {
     e.preventDefault();
     var ok = true;
     ["nome", "email", "mensagem"].forEach(function (name) {
@@ -151,7 +177,8 @@
       .finally(function () { btn.disabled = false; });
   });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
 })();
 
 /* túnel: foto opcional + desenho ao entrar na tela */

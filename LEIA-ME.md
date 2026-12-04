@@ -3,7 +3,9 @@
 Site de página única, em português e inglês, feito só com HTML, CSS e JS. O único arquivo PHP é o `contato.php`, que envia o formulário.
 
 ```
-index.html              página
+index.html              página principal
+videos.html             página de vídeos do Instagram
+assets/js/videos-lista.js  lista dos vídeos do Instagram (é aqui que você cola os links)
 contato.php             envio do formulário (PHP)
 .htaccess               HTTPS, cache e redirecionamento das URLs antigas
 assets/css/style.css    visual
@@ -60,6 +62,9 @@ O restante do prompt continua igual. O terço esquerdo precisa ficar claro e vaz
 - **Clara:** `index-claro.html` + `style.css` + `claro.css`.
 Quando decidir pela clara, apague o `index.html` e renomeie o `index-claro.html` para `index.html`. O vídeo continua com o nome `hero-claro.mp4`.
 
+### Celular
+O vídeo **só é baixado em telas de computador** (900 px de largura ou mais). No celular, com economia de dados ligada ou com conexão lenta, o site não baixa nada do vídeo e mostra a animação em código, que pesa poucos KB. Quem ativou "reduzir movimento" no sistema também vê a animação parada, sem vídeo.
+
 ### Antes de subir, comprima o vídeo
 O ideal é ficar com **menos de 6 MB**, 1920×1080, sem áudio. Pelo HandBrake: H.264, RF 26 a 28 e áudio desligado. Ou pelo ffmpeg:
 
@@ -95,7 +100,28 @@ Salve a foto como **`assets/img/tunel.jpg`**. Ela aparece no lugar do desenho na
 - O formato é horizontal, na proporção de mais ou menos 16:9. A foto é cortada automaticamente para caber no espaço.
 - Use 1600 px de largura, em JPG com menos de 400 KB.
 
-## 4. Como editar textos
+## 4. Página de vídeos (Instagram)
+Os vídeos ficam em `videos.html` (versão escura) e `videos-claro.html` (versão clara). O link "Vídeos" já está no menu das duas versões.
+
+**Para adicionar um vídeo:**
+1. No Instagram, abra o Reel, toque em **⋯ › Copiar link**.
+2. Abra `assets/js/videos-lista.js` (no Bloco de Notas ou no VS Code) e cole o link entre aspas, com vírgula no fim:
+```
+window.TECHSS_VIDEOS = [
+  "https://www.instagram.com/reel/ABC123xyz/",
+  "https://www.instagram.com/reel/DEF456uvw/",
+];
+```
+3. A ordem da lista é a ordem que aparece no site. Pode colar o link do jeito que o Instagram copia (com `?igsh=...` no final): o site limpa sozinho.
+4. Suba só o arquivo `videos-lista.js` alterado para a Locaweb.
+
+Observações:
+- Os vídeos aparecem pelo player oficial do Instagram, com a moldura do Instagram (nome do perfil e botão "Ver no Instagram"). O post precisa ser **público**.
+- O player do Instagram só é carregado quando a pessoa rola até os vídeos, para não pesar a página.
+- Com a lista vazia, a página mostra "Vídeos em breve".
+- Se o Instagram estiver fora do ar ou bloqueado (ex.: rede corporativa), aparece um cartão com o link "Assistir no Instagram".
+
+## 5. Como editar textos
 - **Português:** edite direto no `index.html`.
 - **Inglês:** edite em `assets/js/i18n.js`. A chave é o valor do `data-i18n` do elemento no HTML.
 - **Normas:** ficam nas listas `<ul>` da seção "Áreas de ensaio" no `index.html`. Os nomes das normas são iguais nos dois idiomas.

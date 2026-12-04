@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="theme-light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vídeos | TECHSS</title>
+<meta name="description" content="Vídeos de ensaios, bastidores e conteúdos técnicos do TECHSS, laboratório de ensaios balísticos e de Produtos Controlados pelo Exército.">
+<meta name="theme-color" content="#f4f6f9">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="TECHSS | Laboratório de Ensaios">
+<meta property="og:description" content="Ensaios de armas, munições, proteção balística e menos letais com independência, imparcialidade e confidencialidade.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/claro.css">
+
+</head>
+<body data-page="videos">
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a href="index-claro.html" class="brand" aria-label="TECHSS — início">
+      <img src="assets/img/techss-logo.png" alt="TECHSS Laboratório de Ensaios" width="160" height="48">
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="index-claro.html#credenciais" data-i18n="nav.creds">Credenciais</a>
+      <a href="index-claro.html#sobre" data-i18n="nav.about">Sobre</a>
+      <a href="index-claro.html#ensaios" data-i18n="nav.tests">Ensaios</a>
+      <a href="index-claro.html#tunel" data-i18n="nav.tunnel">Túnel balístico</a>
+      <a href="videos-claro.html" class="is-current" aria-current="page" data-i18n="nav.videos">Vídeos</a>
+      <a href="index-claro.html#contato" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="pt" class="is-active">PT</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a href="index-claro.html#contato" class="btn btn-sm" data-i18n="cta.request">Solicitar ensaio</a>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <p class="label" data-i18n="videos.label">// Vídeos</p>
+    <h1 data-i18n="videos.title">O TECHSS em ação.</h1>
+    <p class="lead" data-i18n="videos.lead">Ensaios, bastidores e conteúdos técnicos do nosso Instagram.</p>
+    <a class="btn btn-ghost" href="https://www.instagram.com/techss_laboratorioeservicos" target="_blank" rel="noopener"><svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span data-i18n="videos.follow">Seguir no Instagram</span></a>
+  </div>
+</section>
+
+<section class="reels-section" aria-label="Vídeos do Instagram">
+  <div class="wrap">
+    <!-- Os vídeos vêm da lista em assets/js/videos-lista.js -->
+    <div class="reels" id="reels"></div>
+    <p class="reels-empty" id="reelsEmpty" hidden data-i18n="videos.empty">Vídeos em breve.</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div>
+      <h2 data-i18n="videos.cta.t">Precisa ensaiar seu produto?</h2>
+      <p data-i18n="videos.cta.d">Conte o que precisa. Retornamos com o plano e a proposta.</p>
+    </div>
+    <a href="index-claro.html#contato" class="btn" data-i18n="cta.request">Solicitar ensaio</a>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="assets/img/techss-logo.png" alt="TECHSS" width="130" height="39">
+    <p data-i18n="footer.tag">Techss: Serviços Especializados em Testes e Análises Técnicas</p>
+    <p class="muted">© <span id="year">2026</span> TECHSS Serviços Especializados</p>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/videos-lista.js"></script>
+<script src="assets/js/videos.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

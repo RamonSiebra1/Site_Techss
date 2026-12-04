@@ -6,6 +6,18 @@ window.TECHSS_I18N = {
     "nav.tests": "Testing",
     "nav.tunnel": "Ballistic tunnel",
     "nav.contact": "Contact",
+    "nav.videos": "Videos",
+
+    "videos.label": "// Videos",
+    "videos.title": "TECHSS in action.",
+    "videos.lead": "Tests, behind the scenes and technical content from our Instagram.",
+    "videos.follow": "Follow on Instagram",
+    "videos.loading": "Loading video…",
+    "videos.open": "Watch on Instagram ↗",
+    "videos.empty": "Videos coming soon.",
+    "videos.cta.t": "Need to test your product?",
+    "videos.cta.d": "Tell us what you need. We will reply with a plan and a proposal.",
+    "_title_videos": "Videos | TECHSS",
     "cta.request": "Request a test",
     "cta.tests": "View testing areas",
 
@@ -87,6 +99,8 @@ window.TECHSS_I18N = {
     "_title": "TECHSS | Ballistic and Controlled Products Testing Laboratory"
   },
   pt: {
+    "videos.loading": "Carregando vídeo…",
+    "videos.open": "Assistir no Instagram ↗",
     "form.sending": "Enviando…",
     "form.ok": "Mensagem enviada. Em breve entraremos em contato.",
     "form.err": "Não foi possível enviar. Escreva para comercial@techss.com.br.",

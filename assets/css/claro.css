@@ -65,3 +65,8 @@
 .theme-light .footer-inner{color:#c9d3e2}
 .theme-light .footer-inner .muted{color:#8a99b0}
 .theme-light .footer-inner img{content:url("../img/techss-logo-dark.png")}
+
+/* página de vídeos */
+.theme-light .page-head{background:radial-gradient(ellipse at 80% 0%,rgba(26,95,214,.10),transparent 55%),#eef2f8}
+.theme-light .reel blockquote.instagram-media{background:#fff!important}
+.theme-light .cta-band{background:#fff}

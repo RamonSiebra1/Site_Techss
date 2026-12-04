@@ -31,6 +31,7 @@
       <a href="#sobre" data-i18n="nav.about">Sobre</a>
       <a href="#ensaios" data-i18n="nav.tests">Ensaios</a>
       <a href="#tunel" data-i18n="nav.tunnel">Túnel balístico</a>
+      <a href="videos-claro.html" data-i18n="nav.videos">Vídeos</a>
       <a href="#contato" data-i18n="nav.contact">Contato</a>
     </nav>
     <div class="header-actions">
@@ -50,10 +51,9 @@
 <section class="hero" aria-label="Apresentação">
   <div class="hero-media">
     <!-- Versão clara: coloque o vídeo em assets/video/hero-claro.mp4 — ele substitui a animação automaticamente -->
-    <video id="heroVideo" class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
-      <source src="assets/video/hero-claro.webm" type="video/webm">
-      <source src="assets/video/hero-claro.mp4" type="video/mp4">
-    </video>
+    <!-- O vídeo só é baixado em telas de computador (900 px ou mais); no celular fica a animação -->
+    <video id="heroVideo" class="hero-video" muted loop playsinline preload="none" aria-hidden="true"
+      data-webm="assets/video/hero-claro.webm" data-mp4="assets/video/hero-claro.mp4"></video>
     <canvas id="blueprint" class="hero-canvas" aria-hidden="true"></canvas>
     <div class="hero-shade"></div>
   </div>
@@ -238,7 +238,7 @@
         <div><dt data-i18n="contact.addr">Endereço</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Av.+Papa+Jo%C3%A3o+XXIII%2C+2311%2C+Mau%C3%A1+-+SP" target="_blank" rel="noopener">Av. Papa João XXIII, 2311 · Galpão 1<br>Mauá – SP · 09370-800</a></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5511945834732" target="_blank" rel="noopener">+55 11 94583-4732</a></dd></div>
         <div><dt>E-mail</dt><dd><a href="mailto:comercial@techss.com.br">comercial@techss.com.br</a></dd></div>
-        <div><dt data-i18n="contact.social">Redes</dt><dd><a href="https://www.instagram.com/techss_laboratorioeservicos" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/techsslaboratorio/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/company/techss-serv-especializados/?originalSubdomain=br" target="_blank" rel="noopener">LinkdIn</a></dd></div>
+        <div><dt data-i18n="contact.social">Redes</dt><dd><a href="https://www.instagram.com/techss_laboratorioeservicos" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/techsslaboratorio/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/company/techss-serv-especializados/?originalSubdomain=br" target="_blank" rel="noopener">LinkedIn</a></dd></div>
       </dl>
     </div>
 
