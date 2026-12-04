@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="theme-light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TECHSS | Laboratório de Ensaios Balísticos e de Produtos Controlados</title>
+<meta name="description" content="O TECHSS é um laboratório acreditado pela Cgcre/Inmetro e designado pela SENASP para ensaios de armas, munições, proteção balística e produtos menos letais. Mauá/SP.">
+<meta name="theme-color" content="#f4f6f9">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="TECHSS | Laboratório de Ensaios">
+<meta property="og:description" content="Ensaios de armas, munições, proteção balística e menos letais com independência, imparcialidade e confidencialidade.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/claro.css">
+
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="TECHSS — início">
+      <img src="assets/img/techss-logo.png" alt="TECHSS Laboratório de Ensaios" width="160" height="48">
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#credenciais" data-i18n="nav.creds">Credenciais</a>
+      <a href="#sobre" data-i18n="nav.about">Sobre</a>
+      <a href="#ensaios" data-i18n="nav.tests">Ensaios</a>
+      <a href="#tunel" data-i18n="nav.tunnel">Túnel balístico</a>
+      <a href="#contato" data-i18n="nav.contact">Contato</a>
+    </nav>
+    <div class="header-actions">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="pt" class="is-active">PT</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a href="#contato" class="btn btn-sm" data-i18n="cta.request">Solicitar ensaio</a>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ===================== HERO ===================== -->
+<section class="hero" aria-label="Apresentação">
+  <div class="hero-media">
+    <!-- Versão clara: coloque o vídeo em assets/video/hero-claro.mp4 — ele substitui a animação automaticamente -->
+    <video id="heroVideo" class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+      <source src="assets/video/hero-claro.webm" type="video/webm">
+      <source src="assets/video/hero-claro.mp4" type="video/mp4">
+    </video>
+    <canvas id="blueprint" class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="hero-shade"></div>
+  </div>
+
+  <div class="wrap hero-content">
+    <p class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">Laboratório de ensaios · Mauá/SP</span></p>
+    <h1 data-i18n="hero.title">Precisão que se prova em ensaio.</h1>
+    <p class="hero-lead" data-i18n="hero.lead">Ensaios de armas, munições, proteção balística e produtos menos letais, com independência, imparcialidade e confidencialidade nos resultados.</p>
+    <div class="hero-cta">
+      <a href="#contato" class="btn" data-i18n="cta.request">Solicitar ensaio</a>
+      <a href="#ensaios" class="btn btn-ghost" data-i18n="cta.tests">Ver áreas de ensaio</a>
+    </div>
+  </div>
+
+  <div class="hero-hud wrap" aria-hidden="true">
+    <span>23°40′S · 46°27′W</span>
+    <span data-i18n="hero.hud">Acreditado Cgcre/Inmetro · Designado SENASP</span>
+    <span class="scroll-cue">SCROLL ↓</span>
+  </div>
+</section>
+
+<!-- ===================== CREDENCIAIS STRIP ===================== -->
+<section class="creds" id="credenciais" aria-label="Credenciais">
+  <div class="wrap creds-grid">
+    <article class="cred">
+      <span class="cred-idx">01</span>
+      <h3 data-i18n="creds.1.t">Acreditação Cgcre/Inmetro</h3>
+      <p data-i18n="creds.1.d">Ensaios executados dentro do escopo acreditado, com rastreabilidade e controle de qualidade.</p>
+      <a class="link" href="http://www.inmetro.gov.br/laboratorios/rble/detalhe_laboratorio.asp?nom_apelido=TECHSS" target="_blank" rel="noopener" data-i18n="creds.1.l">Consultar escopo no Inmetro ↗</a>
+    </article>
+    <article class="cred">
+      <span class="cred-idx">02</span>
+      <h3 data-i18n="creds.2.t">Designação SENASP</h3>
+      <p data-i18n="creds.2.d">Único laboratório designado pela Portaria GAB-SENASP/SENASP/MJSP nº 3, de 27 de março de 2023.</p>
+    </article>
+    <article class="cred">
+      <span class="cred-idx">03</span>
+      <h3 data-i18n="creds.3.t">Túnel balístico veicular</h3>
+      <p data-i18n="creds.3.d">O único túnel balístico da América Latina preparado para ensaios em veículos.</p>
+    </article>
+    <article class="cred">
+      <span class="cred-idx">04</span>
+      <h3 data-i18n="creds.4.t">Gestão própria de PCE</h3>
+      <p data-i18n="creds.4.d">ERP desenvolvido para o controle de ensaios de Produtos Controlados pelo Exército.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== SOBRE ===================== -->
+<section class="section about" id="sobre">
+  <div class="wrap about-grid">
+    <div>
+      <p class="label" data-i18n="about.label">// Sobre o TECHSS</p>
+      <h2 data-i18n="about.title">Dados técnicos que sustentam decisões.</h2>
+    </div>
+    <div class="about-text">
+      <p data-i18n="about.p1">O TECHSS é um laboratório de ensaios de Produtos Controlados pelo Exército. Atuamos em parceria com fabricantes, blindadoras, forças de segurança e órgãos públicos, executando ensaios para certificação, manutenção e desenvolvimento de produtos.</p>
+      <p data-i18n="about.p2">Os ensaios seguem as normas vigentes ou os requisitos definidos pelo fabricante, incluindo ensaios preliminares para apoiar o desenvolvimento antes da certificação.</p>
+      <ul class="pillars">
+        <li><strong data-i18n="about.k1">Independência</strong></li>
+        <li><strong data-i18n="about.k2">Imparcialidade</strong></li>
+        <li><strong data-i18n="about.k3">Confidencialidade</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="notice">
+      <div class="notice-tag" data-i18n="notice.tag">Ensaio ≠ Certificação</div>
+      <p data-i18n="notice.text">O TECHSS ensaia, não certifica. Produzimos os dados técnicos e o relatório de ensaio que o organismo certificador e o cliente usam para tomar suas decisões.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ÁREAS DE ENSAIO ===================== -->
+<section class="section tests" id="ensaios">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label" data-i18n="tests.label">// Áreas de ensaio</p>
+      <h2 data-i18n="tests.title">Quatro frentes. Normas nacionais e internacionais.</h2>
+      <p class="muted" data-i18n="tests.lead">Selecione uma área para ver as normas atendidas. As normas acreditadas fazem parte do escopo Cgcre/Inmetro.</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="Áreas de ensaio">
+      <button role="tab" aria-selected="true" aria-controls="p-armas" id="t-armas" class="tab is-active"><span>01</span><b data-i18n="tests.a.t">Armas</b></button>
+      <button role="tab" aria-selected="false" aria-controls="p-municoes" id="t-municoes" class="tab"><span>02</span><b data-i18n="tests.m.t">Munições</b></button>
+      <button role="tab" aria-selected="false" aria-controls="p-protecao" id="t-protecao" class="tab"><span>03</span><b data-i18n="tests.p.t">Proteção balística</b></button>
+      <button role="tab" aria-selected="false" aria-controls="p-menos" id="t-menos" class="tab"><span>04</span><b data-i18n="tests.l.t">Menos letais</b></button>
+    </div>
+
+    <div class="panels">
+      <div class="panel is-active" role="tabpanel" id="p-armas" aria-labelledby="t-armas">
+        <p class="panel-lead" data-i18n="tests.a.d">Ensaios de desempenho, segurança e durabilidade em armas de fogo, conforme normas técnicas do Exército, da SENASP e referências internacionais.</p>
+        <div class="norms">
+          <div><h4 data-i18n="tests.acc">Acreditadas</h4><ul><li>NEB/T E 266</li><li>NEB/T E 267B M1</li><li>NEB/T E 268</li><li>NT-SENASP 001/2020</li><li>NT-SENASP 004/2021</li><li>NT-SENASP 005/2022</li></ul></div>
+          <div><h4 data-i18n="tests.nacc">Não acreditadas</h4><ul><li>NATO AC/225</li><li>TOP-3-2-045A</li><li>JSG 0131</li><li>NIJ Standard-0112.03</li><li>NIJ Standard-0113.01</li><li>SAAMI Z299.5</li><li>MIL-STD-810G</li></ul></div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-municoes" aria-labelledby="t-municoes" hidden>
+        <p class="panel-lead" data-i18n="tests.m.d">Ensaios de desempenho e conformidade em munições, com medição de pressão, velocidade e funcionamento.</p>
+        <div class="norms">
+          <div><h4 data-i18n="tests.acc">Acreditadas</h4><ul><li>ANSI/SAAMI Z299.1</li><li>ANSI/SAAMI Z299.2</li><li>ANSI/SAAMI Z299.3</li><li>ANSI/SAAMI Z299.4</li><li>MIL-C-46409D</li><li>MIL-A-2550B</li><li>MIL-STD-636</li></ul></div>
+          <div><h4 data-i18n="tests.nacc">Não acreditadas</h4><ul><li>AEP-97 (M-CMOPI)</li><li>CIP</li></ul></div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-protecao" aria-labelledby="t-protecao" hidden>
+        <p class="panel-lead" data-i18n="tests.p.d">Ensaios de resistência balística em coletes, placas, vidros, materiais opacos e veículos blindados.</p>
+        <div class="norms">
+          <div><h4 data-i18n="tests.acc">Acreditadas</h4><ul><li>ABNT NBR 15000:2005</li><li>ABNT NBR 15000-2:2020</li><li>ABNT NBR 15000-3:2022</li><li>NT-SENASP 003/2021</li><li>NIJ 0101.04A</li><li>NIJ 0101.06</li><li>NIJ 0106.01</li><li>NIJ 0108.01</li></ul></div>
+          <div><h4 data-i18n="tests.nacc">Não acreditadas</h4><ul><li>STANAG</li><li>VPAM</li><li>ASTM E3107/E3107M</li><li>NIJ 0115.01</li></ul></div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-menos" aria-labelledby="t-menos" hidden>
+        <p class="panel-lead" data-i18n="tests.l.d">Ensaios em produtos menos letais, incluindo munições de impacto controlado e dispositivos elétricos incapacitantes.</p>
+        <div class="norms">
+          <div><h4 data-i18n="tests.acc">Acreditadas</h4><ul><li>ANSI/SAAMI Z299.2</li><li>ANSI/SAAMI Z299.3</li></ul></div>
+          <div><h4 data-i18n="tests.nacc">Não acreditadas</h4><ul><li>ASTM E3276/E3276M</li><li>MIL-STD-810G</li><li>ANSI/CPLSO 17</li><li>CEI/IEC 62792</li><li>AINM NT-SENASP 002/2020</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TÚNEL ===================== -->
+<section class="section tunnel" id="tunel">
+  <div class="wrap tunnel-grid">
+    <div class="tunnel-art">
+      <!-- Foto do túnel: salve em assets/img/tunel.jpg. Sem a foto, aparece o desenho. -->
+      <img class="tunnel-photo" src="assets/img/tunel.jpg" alt="Túnel balístico do TECHSS para ensaios em veículos">
+      <svg aria-hidden="true" viewBox="0 0 600 340" fill="none" stroke="currentColor" stroke-width="1.2">
+        <g class="t-grid" stroke-width=".5" opacity=".25">
+          <path d="M0 40H600M0 100H600M0 160H600M0 220H600M0 280H600M60 0V340M160 0V340M260 0V340M360 0V340M460 0V340M560 0V340"/>
+        </g>
+        <!-- túnel em perspectiva -->
+        <path class="draw" d="M40 300 L210 190 L390 190 L560 300"/>
+        <path class="draw" d="M40 40 L210 120 L390 120 L560 40"/>
+        <path class="draw" d="M210 120 V190 M390 120 V190"/>
+        <path class="draw" opacity=".5" d="M120 260 V80 M480 260 V80 M165 230 V100 M435 230 V100"/>
+        <!-- veículo simplificado -->
+        <path class="draw car" d="M235 186 L245 168 L265 160 L335 160 L355 168 L366 186 Z M255 168 L270 162 L330 162 L345 168 Z"/>
+        <circle class="draw" cx="258" cy="186" r="6"/><circle class="draw" cx="343" cy="186" r="6"/>
+        <!-- trajetória -->
+        <path class="traj" stroke-dasharray="4 6" d="M560 300 L300 172"/>
+        <circle class="hit" cx="300" cy="172" r="10"/>
+        <text x="586" y="330" text-anchor="end" class="svg-label">TÚNEL BALÍSTICO · VEICULAR</text>
+      </svg>
+    </div>
+    <div>
+      <p class="label" data-i18n="tunnel.label">// Infraestrutura</p>
+      <h2 data-i18n="tunnel.title">O único túnel balístico da América Latina para ensaios em veículos.</h2>
+      <p data-i18n="tunnel.p1">Estrutura dedicada a ensaios de resistência balística em veículos blindados completos, com ambiente controlado e procedimentos alinhados às normas ABNT NBR 15000-2 e VPAM.</p>
+      <p class="muted" data-i18n="tunnel.p2">Blindadoras e fabricantes avaliam o conjunto como ele vai para a rua, não apenas amostras isoladas de material.</p>
+      <a href="#contato" class="btn btn-ghost" data-i18n="tunnel.cta">Agendar ensaio veicular</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESSO ===================== -->
+<section class="section process">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="label" data-i18n="proc.label">// Como funciona</p>
+      <h2 data-i18n="proc.title">Do pedido ao relatório.</h2>
+    </div>
+    <ol class="steps">
+      <li><span>01</span><h3 data-i18n="proc.1.t">Solicitação</h3><p data-i18n="proc.1.d">Você informa o produto, a norma ou os requisitos e o objetivo do ensaio.</p></li>
+      <li><span>02</span><h3 data-i18n="proc.2.t">Planejamento</h3><p data-i18n="proc.2.d">Definimos o plano de ensaio, as amostras necessárias e o cronograma.</p></li>
+      <li><span>03</span><h3 data-i18n="proc.3.t">Execução</h3><p data-i18n="proc.3.d">Ensaio em ambiente controlado, com equipe técnica e rastreabilidade.</p></li>
+      <li><span>04</span><h3 data-i18n="proc.4.t">Relatório</h3><p data-i18n="proc.4.d">Entrega do relatório de ensaio com os resultados, sob confidencialidade.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== CONTATO ===================== -->
+<section class="section contact" id="contato">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="label" data-i18n="contact.label">// Contato</p>
+      <h2 data-i18n="contact.title">Fale com o comercial.</h2>
+      <p class="muted" data-i18n="contact.lead">Conte o que precisa ensaiar. Retornamos com o plano e a proposta.</p>
+      <dl class="contact-list">
+        <div><dt data-i18n="contact.addr">Endereço</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Av.+Papa+Jo%C3%A3o+XXIII%2C+2311%2C+Mau%C3%A1+-+SP" target="_blank" rel="noopener">Av. Papa João XXIII, 2311 · Galpão 1<br>Mauá – SP · 09370-800</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5511945834732" target="_blank" rel="noopener">+55 11 94583-4732</a></dd></div>
+        <div><dt>E-mail</dt><dd><a href="mailto:comercial@techss.com.br">comercial@techss.com.br</a></dd></div>
+        <div><dt data-i18n="contact.social">Redes</dt><dd><a href="https://www.instagram.com/techss_laboratorioeservicos" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/techsslaboratorio/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/company/techss-serv-especializados/?originalSubdomain=br" target="_blank" rel="noopener">LinkdIn</a></dd></div>
+      </dl>
+    </div>
+
+    <form class="form" id="contactForm" action="contato.php" method="post" novalidate>
+      <div class="field"><label for="f-nome" data-i18n="form.name">Nome</label><input id="f-nome" name="nome" required autocomplete="name"></div>
+      <div class="field"><label for="f-empresa" data-i18n="form.company">Empresa</label><input id="f-empresa" name="empresa" autocomplete="organization"></div>
+      <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+      <div class="field"><label for="f-tel" data-i18n="form.phone">Telefone</label><input id="f-tel" name="telefone" type="tel" autocomplete="tel"></div>
+      <div class="field full">
+        <label for="f-area" data-i18n="form.area">Área de interesse</label>
+        <select id="f-area" name="area">
+          <option value="Armas" data-i18n="tests.a.t">Armas</option>
+          <option value="Munições" data-i18n="tests.m.t">Munições</option>
+          <option value="Proteção balística" data-i18n="tests.p.t">Proteção balística</option>
+          <option value="Ensaio veicular" data-i18n="form.vehicle">Ensaio veicular (túnel)</option>
+          <option value="Menos letais" data-i18n="tests.l.t">Menos letais</option>
+          <option value="Outro" data-i18n="form.other">Outro</option>
+        </select>
+      </div>
+      <div class="field full"><label for="f-msg" data-i18n="form.msg">Mensagem</label><textarea id="f-msg" name="mensagem" rows="5" required></textarea></div>
+      <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="form-foot full">
+        <button class="btn" type="submit" data-i18n="form.send">Enviar mensagem</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <img src="assets/img/techss-logo.png" alt="TECHSS" width="130" height="39">
+    <p data-i18n="footer.tag">Techss: Serviços Especializados em Testes e Análises Técnicas</p>
+    <p class="muted">© <span id="year">2026</span> TECHSS Serviços Especializados</p>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/blueprint.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
