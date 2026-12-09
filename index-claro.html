@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TECHSS | Laboratório de Ensaios Balísticos e de Produtos Controlados</title>
-<meta name="description" content="O TECHSS é um laboratório acreditado pela Cgcre/Inmetro e designado pela SENASP para ensaios de armas, munições, proteção balística e produtos menos letais. Mauá/SP.">
+<meta name="description" content="O TECHSS é um laboratório acreditado pela Cgcre/Inmetro e designado pela SENASP para ensaios de armas, munições, proteção balística, produtos menos letais e câmeras corporais. Mauá/SP.">
 <meta name="theme-color" content="#f4f6f9">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="TECHSS | Laboratório de Ensaios">
@@ -61,7 +61,7 @@
   <div class="wrap hero-content">
     <p class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow">Laboratório de ensaios · Mauá/SP</span></p>
     <h1 data-i18n="hero.title">Precisão que se prova em ensaio.</h1>
-    <p class="hero-lead" data-i18n="hero.lead">Ensaios de armas, munições, proteção balística e produtos menos letais, com independência, imparcialidade e confidencialidade nos resultados.</p>
+    <p class="hero-lead" data-i18n="hero.lead">Ensaios de armas, munições, proteção balística, produtos menos letais e câmeras corporais, com independência, imparcialidade e confidencialidade nos resultados.</p>
     <div class="hero-cta">
       <a href="#contato" class="btn" data-i18n="cta.request">Solicitar ensaio</a>
       <a href="#ensaios" class="btn btn-ghost" data-i18n="cta.tests">Ver áreas de ensaio</a>
@@ -87,7 +87,7 @@
     <article class="cred">
       <span class="cred-idx">02</span>
       <h3 data-i18n="creds.2.t">Designação SENASP</h3>
-      <p data-i18n="creds.2.d">Único laboratório designado pela Portaria GAB-SENASP/SENASP/MJSP nº 3, de 27 de março de 2023.</p>
+      <p data-i18n="creds.2.d">Laboratório designado pela SENASP para ensaios conforme Normas Técnicas Senasp.</p>
     </article>
     <article class="cred">
       <span class="cred-idx">03</span>
@@ -133,7 +133,7 @@
   <div class="wrap">
     <div class="section-head">
       <p class="label" data-i18n="tests.label">// Áreas de ensaio</p>
-      <h2 data-i18n="tests.title">Quatro frentes. Normas nacionais e internacionais.</h2>
+      <h2 data-i18n="tests.title">Cinco frentes. Normas nacionais e internacionais.</h2>
       <p class="muted" data-i18n="tests.lead">Selecione uma área para ver as normas atendidas. As normas acreditadas fazem parte do escopo Cgcre/Inmetro.</p>
     </div>
 
@@ -142,6 +142,7 @@
       <button role="tab" aria-selected="false" aria-controls="p-municoes" id="t-municoes" class="tab"><span>02</span><b data-i18n="tests.m.t">Munições</b></button>
       <button role="tab" aria-selected="false" aria-controls="p-protecao" id="t-protecao" class="tab"><span>03</span><b data-i18n="tests.p.t">Proteção balística</b></button>
       <button role="tab" aria-selected="false" aria-controls="p-menos" id="t-menos" class="tab"><span>04</span><b data-i18n="tests.l.t">Menos letais</b></button>
+      <button role="tab" aria-selected="false" aria-controls="p-equip" id="t-equip" class="tab"><span>05</span><b data-i18n="tests.e.t">Equipamentos</b></button>
     </div>
 
     <div class="panels">
@@ -167,10 +168,16 @@
         </div>
       </div>
       <div class="panel" role="tabpanel" id="p-menos" aria-labelledby="t-menos" hidden>
-        <p class="panel-lead" data-i18n="tests.l.d">Ensaios em produtos menos letais, incluindo munições de impacto controlado e dispositivos elétricos incapacitantes.</p>
+        <p class="panel-lead" data-i18n="tests.l.d">Ensaios em produtos menos letais, incluindo munições de impacto controlado, dispositivos elétricos incapacitantes e espargidores (spray de pimenta).</p>
         <div class="norms">
-          <div><h4 data-i18n="tests.acc">Acreditadas</h4><ul><li>ANSI/SAAMI Z299.2</li><li>ANSI/SAAMI Z299.3</li></ul></div>
-          <div><h4 data-i18n="tests.nacc">Não acreditadas</h4><ul><li>ASTM E3276/E3276M</li><li>MIL-STD-810G</li><li>ANSI/CPLSO 17</li><li>CEI/IEC 62792</li><li>AINM NT-SENASP 002/2020</li></ul></div>
+          <div><h4 data-i18n="tests.acc">Acreditadas</h4><ul><li>ANSI/SAAMI Z299.2</li><li>ANSI/SAAMI Z299.3</li><li>NT-SENASP 002/2020</li></ul></div>
+          <div><h4 data-i18n="tests.nacc">Não acreditadas</h4><ul><li>ASTM E3276/E3276M</li><li>MIL-STD-810G</li><li>ANSI/CPLSO 17</li><li>CEI/IEC 62792</li><li>NT-SENASP 015/2026</li></ul></div>
+        </div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-equip" aria-labelledby="t-equip" hidden>
+        <p class="panel-lead" data-i18n="tests.e.d">Ensaios em equipamentos de uso em segurança pública, como câmeras corporais.</p>
+        <div class="norms norms-single">
+          <div><h4 data-i18n="tests.des">Designadas SENASP</h4><ul><li>NT-SENASP 014/2024</li></ul></div>
         </div>
       </div>
     </div>
@@ -220,7 +227,7 @@
     </div>
     <ol class="steps">
       <li><span>01</span><h3 data-i18n="proc.1.t">Solicitação</h3><p data-i18n="proc.1.d">Você informa o produto, a norma ou os requisitos e o objetivo do ensaio.</p></li>
-      <li><span>02</span><h3 data-i18n="proc.2.t">Planejamento</h3><p data-i18n="proc.2.d">Definimos o plano de ensaio, as amostras necessárias e o cronograma.</p></li>
+      <li><span>02</span><h3 data-i18n="proc.2.t">Plano de ensaio</h3><p data-i18n="proc.2.d">O plano de ensaio é definido pela certificadora. Organizamos as amostras e o cronograma para executá-lo.</p></li>
       <li><span>03</span><h3 data-i18n="proc.3.t">Execução</h3><p data-i18n="proc.3.d">Ensaio em ambiente controlado, com equipe técnica e rastreabilidade.</p></li>
       <li><span>04</span><h3 data-i18n="proc.4.t">Relatório</h3><p data-i18n="proc.4.d">Entrega do relatório de ensaio com os resultados, sob confidencialidade.</p></li>
     </ol>
@@ -233,7 +240,7 @@
     <div>
       <p class="label" data-i18n="contact.label">// Contato</p>
       <h2 data-i18n="contact.title">Fale com o comercial.</h2>
-      <p class="muted" data-i18n="contact.lead">Conte o que precisa ensaiar. Retornamos com o plano e a proposta.</p>
+      <p class="muted" data-i18n="contact.lead">Conte o que precisa ensaiar. Retornamos com a proposta.</p>
       <dl class="contact-list">
         <div><dt data-i18n="contact.addr">Endereço</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Av.+Papa+Jo%C3%A3o+XXIII%2C+2311%2C+Mau%C3%A1+-+SP" target="_blank" rel="noopener">Av. Papa João XXIII, 2311 · Galpão 1<br>Mauá – SP · 09370-800</a></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5511945834732" target="_blank" rel="noopener">+55 11 94583-4732</a></dd></div>
@@ -255,6 +262,7 @@
           <option value="Proteção balística" data-i18n="tests.p.t">Proteção balística</option>
           <option value="Ensaio veicular" data-i18n="form.vehicle">Ensaio veicular (túnel)</option>
           <option value="Menos letais" data-i18n="tests.l.t">Menos letais</option>
+          <option value="Equipamentos (câmeras corporais)" data-i18n="form.equip">Equipamentos (câmeras corporais)</option>
           <option value="Outro" data-i18n="form.other">Outro</option>
         </select>
       </div>

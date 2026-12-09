@@ -138,6 +138,9 @@
       var panel = document.getElementById(tb.getAttribute("aria-controls"));
       panel.hidden = !on;
       panel.classList.toggle("is-active", on);
+      if (on && tb.scrollIntoView && tb.parentNode.scrollWidth > tb.parentNode.clientWidth) {
+        tb.parentNode.scrollTo({ left: tb.offsetLeft - 20, behavior: "smooth" });
+      }
     });
   }
 
